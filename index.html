@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vakil Sahab Judgement Generator</title>
+</head>
+<body>
+
+    <h1>⚖️ Vakil Sahab Judgement Generator ⚖️</h1>
+
+    <button onclick="generateJudgement()">
+        Generate Judgement
+    </button>
+
+    <h2 id="result"></h2>
+
+    <script>
+        const judgements = [
+            "Accused is guilty of disappearing for 7 business days.",
+            "Court orders one uninterrupted conversation.",
+            "Accused must send 3 reels as compensation.",
+            "No defence accepted. Guilty as charged.",
+            "Case adjourned until Vakil Sahab stops being mysterious."
+        ];
+
+        function generateJudgement() {
+            const random =
+                judgements[Math.floor(Math.random() * judgements.length)];
+
+            document.getElementById("result").innerText = random;
+        }
+    </script>
+
+</body>
+</html>
